@@ -1,8 +1,0 @@
-fastapi
-uvicorn
-jinja2
-pydantic
-transformers
-safetensors
---extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.6.0+cpu
