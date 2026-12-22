@@ -4,9 +4,12 @@
 This project uses Linear Regression to predict medical insurance charges based on different features such as age, BMI, smoking status, and number of children.
 
 ## Dataset
-**Medical Insurance Cost Dataset**
 
-The dataset contains information about 1,338 individuals.
+**Source:** [Medical Insurance Cost Dataset – Kaggle](https://www.kaggle.com/datasets/mosapabdelghany/medical-insurance-cost-dataset)
+
+The dataset contains information about 1,338 individuals and 7 columns.
+
+**Target variable:** `charges`
 
 Features used:
 - Age
