@@ -9,8 +9,6 @@ This project uses Linear Regression to predict medical insurance charges based o
 
 The dataset contains information about 1,338 individuals and 7 columns.
 
-**Target variable:** `charges`
-
 Features used:
 - Age
 - Sex
@@ -19,7 +17,7 @@ Features used:
 - Smoking status
 - Region
 
-**Target variable:** `charges`
+**Target variable:** charges
 
 ## Steps Performed
 1. Loaded and explored the dataset.
