@@ -1,26 +1,43 @@
-# Linear Regression — Insurance Cost Prediction
+# Linear Regression – Medical Insurance Cost Prediction
 
 ## Overview
-Predicts medical insurance charges using Linear Regression, based on demographic and health-related features.
+This project uses Linear Regression to predict medical insurance charges based on different features such as age, BMI, smoking status, and number of children.
 
 ## Dataset
-[Medical Insurance Cost Dataset](https://www.kaggle.com/datasets/mosapabdelghany/medical-insurance-cost-dataset) — includes age, sex, BMI, number of children, smoking status, and region. Target variable: `charges` (medical insurance cost).
+**Medical Insurance Cost Dataset**
 
-## Steps
-- Data preprocessing (encoding categorical features)
-- Train-test split
-- Model training using Linear Regression
-- Model evaluation using MSE and R² score
+The dataset contains information about 1,338 individuals.
 
-## Results
-- **R² Score:** 0.78
-- **MSE:** 33,596,916
-- **RMSE:** ~5,800
+Features used:
+- Age
+- Sex
+- BMI
+- Number of children
+- Smoking status
+- Region
 
-## Key Learnings
-- One-hot encoding vs. label encoding, and when to use each
-- Understanding model performance metrics (MSE, RMSE, R²) and what they actually represent
-- Effect of feature scaling and target scale on interpretation
+**Target variable:** `charges`
 
-## Notes / Limitations
-R² of 0.78 leaves some variance unexplained — likely due to `charges` having a long right tail (a small number of high-cost outliers, often smokers with additional health complications). A log-transform on the target or a non-linear model could likely improve on this baseline.
+## Steps Performed
+1. Loaded and explored the dataset.
+2. Checked for missing values and understood the data.
+3. Preprocessed categorical features using encoding.
+4. Split the dataset into training and testing sets.
+5. Trained a Linear Regression model.
+6. Evaluated the model using the R² score.
+
+## Model Performance
+
+**R² Score: 0.7811**
+
+The model explains approximately 78.11% of the variation in insurance charges on the test dataset.
+
+## What I Learned
+- Understanding Linear Regression.
+- Handling categorical features through encoding.
+- Splitting data into training and testing sets.
+- Training a regression model using Scikit-learn.
+- Evaluating model performance using the R² score.
+
+## Conclusion
+This project helped me understand how Linear Regression works on a real-world dataset and how different features can be used to predict continuous numerical values.
