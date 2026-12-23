@@ -17,7 +17,7 @@ Features used:
 - Smoking status
 - Region
 
-**Target variable:** charges
+**Target variable:** `charges`
 
 ## Steps Performed
 1. Loaded and explored the dataset.
