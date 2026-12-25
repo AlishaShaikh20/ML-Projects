@@ -19,7 +19,7 @@ Projects involving regression and classification to predict outcomes using label
 | [Employee Turnover Prediction](./Supervised_Machine_Learning/Logistic_Regression/) | Classification | Logistic Regression (L1, L2) | Accuracy: ~87% |
 | [Iris Flower Classification](./Supervised_Machine_Learning/KNN_and_Naive_Bayes/) | Classification | KNN, Gaussian Naive Bayes, Logistic Regression | Accuracy: 1.00 |
 | [ShopSmart Purchase Prediction](./Supervised_Machine_Learning/Decision_Tree/) | Classification | Decision Tree | F1: 0.634 |
-| [CreditWise Loan Approval](./Supervised_Machine_Learning/CreditWise_Loan_Approval_System/) | Classification | Logistic Regression, KNN, Naive Bayes | F1: 0.790 |
+| [CreditWise Loan Approval](./Supervised_Machine_Learning/CreditWise_Loan_Approval_System/) | Classification | Logistic Regression, KNN, Naive Bayes | F1: 0.810 |
 
 [Explore Supervised Learning Projects →](./Supervised_Machine_Learning/)
 
