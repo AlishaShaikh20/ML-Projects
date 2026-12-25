@@ -1,53 +1,59 @@
-# Machine Learning Fundamentals
+# Machine Learning Projects
 
-Hands-on implementations from my AI/ML coursework (Apna College) — one folder per project, each with a working notebook, real results, and a short writeup.
+A collection of hands-on machine learning projects built using Python and Scikit-learn. This repository covers supervised and unsupervised learning, with a focus on understanding algorithms, preprocessing techniques, model evaluation, and practical applications.
 
-## Progress
+## Repository Structure
 
-| Project | Algorithm(s) | Status |
+| Category | Description |
+|---|---|
+| [Supervised Machine Learning](./Supervised_Machine_Learning/) | Regression and classification projects |
+| [Unsupervised Learning](./Unsupervised_Learning/) | Clustering and pattern discovery projects |
+
+## 1. Supervised Machine Learning
+
+Projects involving regression and classification to predict outcomes using labelled datasets.
+
+| Project | Type | Models / Techniques | Key Result |
+|---|---|---|---|
+| [Insurance Cost Prediction](./Supervised_Machine_Learning/LinearRegression/) | Regression | Linear Regression | R²: 0.78 |
+| [Employee Turnover Prediction](./Supervised_Machine_Learning/Logistic_Regression/) | Classification | Logistic Regression (L1, L2) | Accuracy: ~87% |
+| [Iris Flower Classification](./Supervised_Machine_Learning/KNN_and_Naive_Bayes/) | Classification | KNN, Gaussian Naive Bayes, Logistic Regression | Accuracy: 1.00 |
+| [ShopSmart Purchase Prediction](./Supervised_Machine_Learning/Decision_Tree/) | Classification | Decision Tree | F1: 0.634 |
+| [CreditWise Loan Approval](./Supervised_Machine_Learning/CreditWise_Loan_Approval_System/) | Classification | Logistic Regression, KNN, Naive Bayes | F1: 0.790 |
+
+[Explore Supervised Learning Projects →](./Supervised_Machine_Learning/)
+
+## 2. Unsupervised Learning
+
+Projects focused on discovering hidden patterns, relationships, and natural groupings in data without predefined target labels.
+
+| Project | Objective | Models / Techniques |
 |---|---|---|
-| **Supervised Learning** | | |
-| Insurance Cost Prediction | Linear Regression | ✅ |
-| Employee Turnover Prediction | Logistic Regression | ✅ |
-| Iris Flower Classification | KNN, Naive Bayes, Logistic Regression | ✅ |
-| CreditWise Loan Approval | Logistic Regression, KNN, Naive Bayes (compared) | ✅ |
-| ShopSmart Purchase Prediction | Decision Tree | ✅ |
-| SVM | — | 🔜 |
-| Ensemble Methods (Boosting, Voting/Stacking) | NovaGen Lab | 🔜 |
-| **Unsupervised Learning** | | |
-| SmartCart Customer Segmentation | K-Means, Agglomerative Clustering | ✅ |
-| Thyroid Anomaly Detection | Isolation Forest, Local Outlier Factor | ✅ |
+| [SmartCart Customer Segmentation](./Unsupervised_Learning/SmartCart_Customer_Segmentation_System/) | Group e-commerce customers based on spending and engagement | K-Means, Agglomerative Clustering, PCA |
+| [Thyroid Anomaly Detection](./Unsupervised_Learning/Thyroid_Anomaly_Detection_System/) | Explore unusual patterns in thyroid data | See project README |
 
-*Updated as each project is finished and pushed.*
+[Explore Unsupervised Learning Projects →](./Unsupervised_Learning/)
 
----
+## Skills and Concepts Practiced
 
-## Projects
-
-### Supervised Learning
-*(All notebooks live in [`Supervised_Machine_Learning/`](./Supervised_Machine_Learning))*
-
-**Insurance Cost Prediction** — Linear Regression predicting medical insurance charges. R² 0.78.
-
-**Employee Turnover Prediction** — Logistic Regression with L1/L2 comparison. Best accuracy ~87% (L1).
-
-**Iris Flower Classification** — KNN, Naive Bayes, and Logistic Regression compared side by side. All hit perfect scores (expected given the dataset).
-
-**CreditWise Loan Approval** — Compared Logistic Regression, Naive Bayes, and KNN on loan approval data. Logistic Regression performed best (F1: 0.79).
-
-**ShopSmart Purchase Prediction** — Decision Tree predicting purchase likelihood from visitor sessions. F1: 0.634, beating the 0.55 benchmark.
-
-### Unsupervised Learning
-
-**SmartCart Customer Segmentation** — K-Means and Agglomerative clustering identifying 4 distinct customer segments (from Moderate Value to Loyal Premium) from spending and engagement data, using PCA and Silhouette Score for evaluation.
-
-**Thyroid Anomaly Detection** — Compared Isolation Forest and Local Outlier Factor to flag anomalous patient records in thyroid health data, purely from data patterns with no labels used during training.
-
----
-
-## Looking for Deep Learning or GenAI?
-- **Deep Learning (ANN, CNN, RNN, GAN):** Moved to my separate [Deep-Learning](https://github.com/AlishaShaikh20/Deep-Learning) repo.
+- Data Cleaning and Exploratory Data Analysis
+- Feature Engineering and Feature Scaling
+- Regression and Classification
+- Clustering and Dimensionality Reduction
+- Model Training and Evaluation
+- Hyperparameter Tuning and Regularization
+- Metrics: Accuracy, Precision, Recall, F1 Score, R², RMSE, and Silhouette Score
 
 ## Tech Stack
 
-Python · Scikit-learn · Pandas · NumPy · Matplotlib · Seaborn
+**Languages:** Python
+
+**Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+
+**Environment:** Jupyter Notebook
+
+## About This Repository
+
+This repository documents my practical learning journey in machine learning, from implementing foundational algorithms to building end-to-end projects and interpreting their results.
+
+Each project folder contains its respective notebook, supporting dataset where applicable, and README documenting the problem, approach, and findings.
